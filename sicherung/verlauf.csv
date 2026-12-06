@@ -1410,3 +1410,290 @@ datum;markt;produkt;liter;preis;preis_pro_liter;gueltig_bis;gueltig_von;gruppe
 2026-11-29;ROSSMANN;Energy Drink;0.25;0.99;3.96;2026-12-04;2026-11-30;Red Bull
 2026-11-29;REWE (47053);Energy Drink;0.25;0.99;3.96;2026-12-05;2026-11-30;Red Bull
 2026-11-29;Netto Marken-Discount;Energy Drink;0.355;1.59;4.48;2026-12-05;2026-11-30;Red Bull
+2026-11-30;Kaufland;Cola;2;1.29;0.65;2026-12-05;2026-11-30;coca cola
+2026-11-30;ALDI SÜD;Original Taste;2;1.29;0.65;2026-12-12;2026-12-11;coca cola
+2026-11-30;PENNY;Cola;2;1.49;0.75;2026-12-05;2026-11-30;coca cola
+2026-11-30;Lidl;Limonade;2;1.49;0.75;2026-12-05;2026-12-03;coca cola
+2026-11-30;REWE (47053);Cola;2;1.49;0.75;2026-12-05;2026-11-30;coca cola
+2026-11-30;Netto Marken-Discount;Limonade;2;1.99;1;2026-12-05;2026-12-04;coca cola
+2026-11-30;REWE (47053);Cola;10;12.99;1.3;2026-12-05;2026-11-30;coca cola
+2026-11-30;ALDI SÜD;Original Taste;6;7.99;1.33;2026-12-05;2026-12-04;coca cola
+2026-11-30;REWE (47053);Cola;6;7.99;1.33;2026-12-05;2026-11-30;coca cola
+2026-11-30;Thomas Philipps;Erfrischungsgetränke;0.33;0.49;1.48;2026-12-05;2026-11-30;coca cola
+2026-11-30;ALDI SÜD;Cola;1.98;3.49;1.76;2026-12-12;2026-12-07;coca cola
+2026-11-30;REWE (47053);Cola;3.3;5.99;1.82;2026-12-05;2026-11-30;coca cola
+2026-11-30;ROSSMANN;Cola;0.5;0.99;1.98;2026-12-04;2026-11-30;coca cola
+2026-11-30;PENNY;Cola;1.98;3.99;2.02;2026-12-05;2026-12-03;coca cola
+2026-11-30;Lidl;Cola;1.98;3.99;2.02;2026-12-12;2026-12-07;coca cola
+2026-11-30;Netto Marken-Discount;Limonade;1.98;3.99;2.02;2026-12-05;2026-11-30;coca cola
+2026-11-30;REWE (47053);Cola;1.98;3.99;2.02;2026-12-05;2026-11-30;coca cola
+2026-11-30;Netto Marken-Discount;Mischgetränk;1.98;9.99;5.05;2026-12-05;2026-11-30;coca cola
+2026-11-30;Kaufland;Nutella Nuss-Nugat Creme;1;5.99;5.99;2026-12-05;2026-11-30;Ferrero Nutella Brotaufstrich
+2026-11-30;PENNY;Nutella Nuss-Nugat Creme;0.825;4.99;6.05;2026-12-05;2026-11-30;Ferrero Nutella Brotaufstrich
+2026-11-30;REWE (47053);Nutella Plant-Based Vegan;0.35;2.49;7.11;2026-12-05;2026-11-30;Ferrero Nutella Brotaufstrich
+2026-11-30;Lidl;Nutella;1;7.49;7.49;2026-12-12;2026-12-07;Ferrero Nutella Brotaufstrich
+2026-11-30;Kaufland;Nutella Biscuits;0.304;2.99;9.84;2026-12-05;2026-11-30;Ferrero Nutella Brotaufstrich
+2026-11-30;Kaufland;Nutella B-ready;0.132;1.99;15.08;2026-12-05;2026-11-30;Ferrero Nutella Brotaufstrich
+2026-11-30;Lidl;Nutella 2 Deko-Gewürzstreuer;0.06;4.29;71.5;2026-12-05;2026-11-30;Ferrero Nutella Brotaufstrich
+2026-11-30;Lidl;Tomato-Ketchup;1.17;2.99;2.56;2026-12-12;2026-12-10;Heinz Ketchup
+2026-11-30;ALDI SÜD;Tomato-Ketchup;0.4;1.49;3.72;2026-12-05;2026-11-30;Heinz Ketchup
+2026-11-30;Kaufland;H-Milch;1;0.79;0.79;2026-12-05;2026-12-03;K-Classic H-Vollmilch
+2026-11-30;PENNY;Spaghetteria;0.178;1.49;8.37;2026-12-05;2026-12-03;Knorr Spaghetteria
+2026-11-30;Kaufland;Unstoppables Wäscheparfüm XL;0.495;7.99;16.14;2026-12-05;2026-12-03;Lenor Wäscheparfüm XL
+2026-11-30;Lidl;Energy Drink;0.5;0.75;1.5;2026-12-12;2026-12-10;Monster Energy
+2026-11-30;PENNY;Energy Drink;5;8.89;1.78;2026-12-05;2026-12-03;Monster Energy
+2026-11-30;Kaufland;Cremefine;0.25;0.79;3.16;2026-12-05;2026-12-04;Rama Cremefine
+2026-11-30;ALDI SÜD;Cremefine;0.25;0.79;3.16;2026-12-12;2026-12-11;Rama Cremefine
+2026-11-30;Lidl;Cremefine;0.25;0.99;3.96;2026-12-12;2026-12-10;Rama Cremefine
+2026-11-30;ALDI SÜD;Ramen Nudeln vegan;0.3;0.79;2.63;2026-12-12;2026-12-07;Ramen
+2026-11-30;ALDI SÜD;Ramen Premium;0.088;0.99;11.25;2026-12-12;2026-12-11;Ramen
+2026-11-30;REWE (47053);Chicken Ramen;0.115;1.49;12.96;2026-12-05;2026-11-30;Ramen
+2026-11-30;Lidl;Energy Drink;1.5;5.29;3.53;2026-12-05;2026-11-30;Red Bull
+2026-11-30;ROSSMANN;Energy Drink;0.25;0.99;3.96;2026-12-04;2026-11-30;Red Bull
+2026-11-30;REWE (47053);Energy Drink;0.25;0.99;3.96;2026-12-05;2026-11-30;Red Bull
+2026-11-30;Netto Marken-Discount;Energy Drink;0.355;1.59;4.48;2026-12-05;2026-11-30;Red Bull
+2026-12-01;Kaufland;Cola;2;1.29;0.65;2026-12-05;2026-11-30;coca cola
+2026-12-01;ALDI SÜD;Original Taste;2;1.29;0.65;2026-12-12;2026-12-11;coca cola
+2026-12-01;PENNY;Cola;2;1.49;0.75;2026-12-05;2026-11-30;coca cola
+2026-12-01;Lidl;Limonade;2;1.49;0.75;2026-12-05;2026-12-03;coca cola
+2026-12-01;REWE (47053);Cola;2;1.49;0.75;2026-12-05;2026-11-30;coca cola
+2026-12-01;Netto Marken-Discount;Limonade;2;1.99;1;2026-12-05;2026-12-04;coca cola
+2026-12-01;REWE (47053);Cola;10;12.99;1.3;2026-12-05;2026-11-30;coca cola
+2026-12-01;ALDI SÜD;Original Taste;6;7.99;1.33;2026-12-05;2026-12-04;coca cola
+2026-12-01;REWE (47053);Cola;6;7.99;1.33;2026-12-05;2026-11-30;coca cola
+2026-12-01;Thomas Philipps;Erfrischungsgetränke;0.33;0.49;1.48;2026-12-05;2026-11-30;coca cola
+2026-12-01;ALDI SÜD;Cola;1.98;3.49;1.76;2026-12-12;2026-12-07;coca cola
+2026-12-01;REWE (47053);Cola;3.3;5.99;1.82;2026-12-05;2026-11-30;coca cola
+2026-12-01;ROSSMANN;Cola;0.5;0.99;1.98;2026-12-04;2026-11-30;coca cola
+2026-12-01;PENNY;Cola;1.98;3.99;2.02;2026-12-05;2026-12-03;coca cola
+2026-12-01;Lidl;Cola;1.98;3.99;2.02;2026-12-12;2026-11-29;coca cola
+2026-12-01;Netto Marken-Discount;Limonade;1.98;3.99;2.02;2026-12-05;2026-11-30;coca cola
+2026-12-01;REWE (47053);Cola;1.98;3.99;2.02;2026-12-05;2026-11-30;coca cola
+2026-12-01;trinkgut;Cola;0.33;0.79;2.39;2026-12-05;2026-11-30;coca cola
+2026-12-01;Netto Marken-Discount;Mischgetränk;1.98;9.99;5.05;2026-12-05;2026-11-30;coca cola
+2026-12-01;Kaufland;Nutella Nuss-Nugat Creme;1;5.99;5.99;2026-12-05;2026-11-30;Ferrero Nutella Brotaufstrich
+2026-12-01;PENNY;Nutella Nuss-Nugat Creme;0.825;4.99;6.05;2026-12-05;2026-11-30;Ferrero Nutella Brotaufstrich
+2026-12-01;REWE (47053);Nutella Plant-Based Vegan;0.35;2.49;7.11;2026-12-05;2026-11-30;Ferrero Nutella Brotaufstrich
+2026-12-01;Lidl;Nutella;1;7.49;7.49;2026-12-12;2026-11-29;Ferrero Nutella Brotaufstrich
+2026-12-01;Kaufland;Nutella Biscuits;0.304;2.99;9.84;2026-12-05;2026-11-30;Ferrero Nutella Brotaufstrich
+2026-12-01;Kaufland;Nutella B-ready;0.132;1.99;15.08;2026-12-05;2026-11-30;Ferrero Nutella Brotaufstrich
+2026-12-01;Lidl;Nutella 2 Deko-Gewürzstreuer;0.06;4.29;71.5;2026-12-05;2026-11-30;Ferrero Nutella Brotaufstrich
+2026-12-01;Lidl;Tomato-Ketchup;1.17;2.99;2.56;2026-12-12;2026-12-10;Heinz Ketchup
+2026-12-01;ALDI SÜD;Tomato-Ketchup;0.4;1.49;3.72;2026-12-05;2026-11-30;Heinz Ketchup
+2026-12-01;Kaufland;H-Milch;1;0.79;0.79;2026-12-05;2026-12-03;K-Classic H-Vollmilch
+2026-12-01;PENNY;Spaghetteria;0.178;1.49;8.37;2026-12-05;2026-12-03;Knorr Spaghetteria
+2026-12-01;Kaufland;Unstoppables Wäscheparfüm XL;0.495;7.99;16.14;2026-12-05;2026-12-03;Lenor Wäscheparfüm XL
+2026-12-01;Lidl;Energy Drink;0.5;0.75;1.5;2026-12-12;2026-12-10;Monster Energy
+2026-12-01;PENNY;Energy Drink;5;8.89;1.78;2026-12-05;2026-12-03;Monster Energy
+2026-12-01;Kaufland;Cremefine;0.25;0.79;3.16;2026-12-05;2026-12-04;Rama Cremefine
+2026-12-01;ALDI SÜD;Cremefine;0.25;0.79;3.16;2026-12-12;2026-12-11;Rama Cremefine
+2026-12-01;Lidl;Cremefine;0.25;0.99;3.96;2026-12-12;2026-12-10;Rama Cremefine
+2026-12-01;ALDI SÜD;Ramen Nudeln vegan;0.3;0.79;2.63;2026-12-12;2026-12-07;Ramen
+2026-12-01;ALDI SÜD;Ramen Premium;0.088;0.99;11.25;2026-12-12;2026-12-11;Ramen
+2026-12-01;REWE (47053);Chicken Ramen;0.115;1.49;12.96;2026-12-05;2026-11-30;Ramen
+2026-12-01;Lidl;Energy Drink;1.5;5.29;3.53;2026-12-05;2026-11-30;Red Bull
+2026-12-01;ROSSMANN;Energy Drink;0.25;0.99;3.96;2026-12-04;2026-11-30;Red Bull
+2026-12-01;trinkgut;Energy Drink;0.25;0.99;3.96;2026-12-05;2026-11-30;Red Bull
+2026-12-01;REWE (47053);Energy Drink;0.25;0.99;3.96;2026-12-05;2026-11-30;Red Bull
+2026-12-01;Netto Marken-Discount;Energy Drink;0.355;1.59;4.48;2026-12-05;2026-11-30;Red Bull
+2026-12-02;Kaufland;Cola;2;1.29;0.65;2026-12-05;2026-11-30;coca cola
+2026-12-02;ALDI SÜD;Original Taste;2;1.29;0.65;2026-12-12;2026-12-11;coca cola
+2026-12-02;PENNY;Cola;2;1.49;0.75;2026-12-05;2026-11-30;coca cola
+2026-12-02;Lidl;Limonade;2;1.49;0.75;2026-12-05;2026-12-03;coca cola
+2026-12-02;REWE (47053);Cola;2;1.49;0.75;2026-12-05;2026-11-30;coca cola
+2026-12-02;Netto Marken-Discount;Limonade;2;1.99;1;2026-12-05;2026-12-04;coca cola
+2026-12-02;REWE (47053);Cola;10;12.99;1.3;2026-12-05;2026-11-30;coca cola
+2026-12-02;ALDI SÜD;Original Taste;6;7.99;1.33;2026-12-05;2026-12-04;coca cola
+2026-12-02;REWE (47053);Cola;6;7.99;1.33;2026-12-05;2026-11-30;coca cola
+2026-12-02;Thomas Philipps;Erfrischungsgetränke;0.33;0.49;1.48;2026-12-05;2026-11-30;coca cola
+2026-12-02;ALDI SÜD;Cola;1.98;3.49;1.76;2026-12-12;2026-12-07;coca cola
+2026-12-02;REWE (47053);Cola;3.3;5.99;1.82;2026-12-05;2026-11-30;coca cola
+2026-12-02;ROSSMANN;Cola;0.5;0.99;1.98;2026-12-04;2026-11-30;coca cola
+2026-12-02;PENNY;Cola;1.98;3.99;2.02;2026-12-05;2026-12-03;coca cola
+2026-12-02;Lidl;Cola;1.98;3.99;2.02;2026-12-12;2026-11-29;coca cola
+2026-12-02;Netto Marken-Discount;Limonade;1.98;3.99;2.02;2026-12-05;2026-11-30;coca cola
+2026-12-02;REWE (47053);Cola;1.98;3.99;2.02;2026-12-05;2026-11-30;coca cola
+2026-12-02;trinkgut;Cola;0.33;0.79;2.39;2026-12-05;2026-11-30;coca cola
+2026-12-02;Netto Marken-Discount;Mischgetränk;1.98;9.99;5.05;2026-12-05;2026-11-30;coca cola
+2026-12-02;Kaufland;Nutella Nuss-Nugat Creme;1;5.99;5.99;2026-12-05;2026-11-30;Ferrero Nutella Brotaufstrich
+2026-12-02;PENNY;Nutella Nuss-Nugat Creme;0.825;4.99;6.05;2026-12-05;2026-11-30;Ferrero Nutella Brotaufstrich
+2026-12-02;REWE (47053);Nutella Plant-Based Vegan;0.35;2.49;7.11;2026-12-05;2026-11-30;Ferrero Nutella Brotaufstrich
+2026-12-02;Lidl;Nutella;1;7.49;7.49;2026-12-12;2026-11-29;Ferrero Nutella Brotaufstrich
+2026-12-02;Kaufland;Nutella Biscuits;0.304;2.99;9.84;2026-12-05;2026-11-30;Ferrero Nutella Brotaufstrich
+2026-12-02;Kaufland;Nutella B-ready;0.132;1.99;15.08;2026-12-05;2026-11-30;Ferrero Nutella Brotaufstrich
+2026-12-02;Lidl;Nutella 2 Deko-Gewürzstreuer;0.06;4.29;71.5;2026-12-05;2026-11-30;Ferrero Nutella Brotaufstrich
+2026-12-02;Lidl;Tomato-Ketchup;1.17;2.99;2.56;2026-12-12;2026-12-10;Heinz Ketchup
+2026-12-02;ALDI SÜD;Tomato-Ketchup;0.4;1.49;3.72;2026-12-05;2026-11-30;Heinz Ketchup
+2026-12-02;Kaufland;H-Milch;1;0.79;0.79;2026-12-05;2026-12-03;K-Classic H-Vollmilch
+2026-12-02;PENNY;Spaghetteria;0.178;1.49;8.37;2026-12-05;2026-12-03;Knorr Spaghetteria
+2026-12-02;Kaufland;Unstoppables Wäscheparfüm XL;0.495;7.99;16.14;2026-12-05;2026-12-03;Lenor Wäscheparfüm XL
+2026-12-02;Lidl;Energy Drink;0.5;0.75;1.5;2026-12-12;2026-12-10;Monster Energy
+2026-12-02;PENNY;Energy Drink;5;8.89;1.78;2026-12-05;2026-12-03;Monster Energy
+2026-12-02;Kaufland;Cremefine;0.25;0.79;3.16;2026-12-05;2026-12-04;Rama Cremefine
+2026-12-02;ALDI SÜD;Cremefine;0.25;0.79;3.16;2026-12-12;2026-12-11;Rama Cremefine
+2026-12-02;Lidl;Cremefine;0.25;0.99;3.96;2026-12-12;2026-12-10;Rama Cremefine
+2026-12-02;ALDI SÜD;Ramen Nudeln vegan;0.3;0.79;2.63;2026-12-12;2026-12-07;Ramen
+2026-12-02;ALDI SÜD;Ramen Premium;0.088;0.99;11.25;2026-12-12;2026-12-11;Ramen
+2026-12-02;REWE (47053);Chicken Ramen;0.115;1.49;12.96;2026-12-05;2026-11-30;Ramen
+2026-12-02;Lidl;Energy Drink;1.5;5.29;3.53;2026-12-05;2026-11-30;Red Bull
+2026-12-02;ROSSMANN;Energy Drink;0.25;0.99;3.96;2026-12-04;2026-11-30;Red Bull
+2026-12-02;trinkgut;Energy Drink;0.25;0.99;3.96;2026-12-05;2026-11-30;Red Bull
+2026-12-02;REWE (47053);Energy Drink;0.25;0.99;3.96;2026-12-05;2026-11-30;Red Bull
+2026-12-02;Netto Marken-Discount;Energy Drink;0.355;1.59;4.48;2026-12-05;2026-11-30;Red Bull
+2026-12-03;Kaufland;Cola;2;1.29;0.65;2026-12-05;2026-11-30;coca cola
+2026-12-03;ALDI SÜD;Original Taste;2;1.29;0.65;2026-12-12;2026-12-11;coca cola
+2026-12-03;PENNY;Cola;2;1.49;0.75;2026-12-05;2026-11-30;coca cola
+2026-12-03;Lidl;Limonade;2;1.49;0.75;2026-12-05;2026-12-03;coca cola
+2026-12-03;REWE (47053);Cola;2;1.49;0.75;2026-12-05;2026-11-30;coca cola
+2026-12-03;Netto Marken-Discount;Limonade;2;1.99;1;2026-12-05;2026-12-04;coca cola
+2026-12-03;REWE (47053);Cola;10;12.99;1.3;2026-12-05;2026-11-30;coca cola
+2026-12-03;ALDI SÜD;Original Taste;6;7.99;1.33;2026-12-05;2026-12-04;coca cola
+2026-12-03;REWE (47053);Cola;6;7.99;1.33;2026-12-05;2026-11-30;coca cola
+2026-12-03;Thomas Philipps;Erfrischungsgetränke;0.33;0.49;1.48;2026-12-05;2026-11-30;coca cola
+2026-12-03;ALDI SÜD;Cola;1.98;3.49;1.76;2026-12-12;2026-12-07;coca cola
+2026-12-03;REWE (47053);Cola;3.3;5.99;1.82;2026-12-05;2026-11-30;coca cola
+2026-12-03;ROSSMANN;Cola;0.5;0.99;1.98;2026-12-04;2026-11-30;coca cola
+2026-12-03;PENNY;Cola;1.98;3.99;2.02;2026-12-05;2026-12-03;coca cola
+2026-12-03;Lidl;Cola;1.98;3.99;2.02;2026-12-12;2026-11-29;coca cola
+2026-12-03;Netto Marken-Discount;Limonade;1.98;3.99;2.02;2026-12-05;2026-11-30;coca cola
+2026-12-03;REWE (47053);Cola;1.98;3.99;2.02;2026-12-05;2026-11-30;coca cola
+2026-12-03;trinkgut;Cola;0.33;0.79;2.39;2026-12-05;2026-11-30;coca cola
+2026-12-03;Netto Marken-Discount;Mischgetränk;1.98;9.99;5.05;2026-12-05;2026-11-30;coca cola
+2026-12-03;Kaufland;Nutella Nuss-Nugat Creme;1;5.99;5.99;2026-12-05;2026-11-30;Ferrero Nutella Brotaufstrich
+2026-12-03;PENNY;Nutella Nuss-Nugat Creme;0.825;4.99;6.05;2026-12-05;2026-11-30;Ferrero Nutella Brotaufstrich
+2026-12-03;REWE (47053);Nutella Plant-Based Vegan;0.35;2.49;7.11;2026-12-05;2026-11-30;Ferrero Nutella Brotaufstrich
+2026-12-03;Lidl;Nutella;1;7.49;7.49;2026-12-12;2026-11-29;Ferrero Nutella Brotaufstrich
+2026-12-03;Kaufland;Nutella Biscuits;0.304;2.99;9.84;2026-12-05;2026-11-30;Ferrero Nutella Brotaufstrich
+2026-12-03;Kaufland;Nutella B-ready;0.132;1.99;15.08;2026-12-05;2026-11-30;Ferrero Nutella Brotaufstrich
+2026-12-03;Lidl;Nutella 2 Deko-Gewürzstreuer;0.06;4.29;71.5;2026-12-05;2026-11-30;Ferrero Nutella Brotaufstrich
+2026-12-03;Lidl;Tomato-Ketchup;1.17;2.99;2.56;2026-12-12;2026-12-10;Heinz Ketchup
+2026-12-03;ALDI SÜD;Tomato-Ketchup;0.4;1.49;3.72;2026-12-05;2026-11-30;Heinz Ketchup
+2026-12-03;Kaufland;H-Milch;1;0.79;0.79;2026-12-05;2026-12-03;K-Classic H-Vollmilch
+2026-12-03;PENNY;Spaghetteria;0.178;1.49;8.37;2026-12-05;2026-12-03;Knorr Spaghetteria
+2026-12-03;Kaufland;Unstoppables Wäscheparfüm XL;0.495;7.99;16.14;2026-12-05;2026-12-03;Lenor Wäscheparfüm XL
+2026-12-03;Lidl;Energy Drink;0.5;0.75;1.5;2026-12-12;2026-12-10;Monster Energy
+2026-12-03;PENNY;Energy Drink;5;8.89;1.78;2026-12-05;2026-12-03;Monster Energy
+2026-12-03;Kaufland;Cremefine;0.25;0.79;3.16;2026-12-05;2026-12-04;Rama Cremefine
+2026-12-03;ALDI SÜD;Cremefine;0.25;0.79;3.16;2026-12-12;2026-12-11;Rama Cremefine
+2026-12-03;Lidl;Cremefine;0.25;0.99;3.96;2026-12-12;2026-12-10;Rama Cremefine
+2026-12-03;ALDI SÜD;Ramen Nudeln vegan;0.3;0.79;2.63;2026-12-12;2026-12-07;Ramen
+2026-12-03;ALDI SÜD;Ramen Premium;0.088;0.99;11.25;2026-12-12;2026-12-11;Ramen
+2026-12-03;REWE (47053);Chicken Ramen;0.115;1.49;12.96;2026-12-05;2026-11-30;Ramen
+2026-12-03;Lidl;Energy Drink;1.5;5.29;3.53;2026-12-05;2026-11-30;Red Bull
+2026-12-03;ROSSMANN;Energy Drink;0.25;0.99;3.96;2026-12-04;2026-11-30;Red Bull
+2026-12-03;trinkgut;Energy Drink;0.25;0.99;3.96;2026-12-05;2026-11-30;Red Bull
+2026-12-03;REWE (47053);Energy Drink;0.25;0.99;3.96;2026-12-05;2026-11-30;Red Bull
+2026-12-03;Netto Marken-Discount;Energy Drink;0.355;1.59;4.48;2026-12-05;2026-11-30;Red Bull
+2026-12-04;Kaufland;Cola;2;1.29;0.65;2026-12-05;2026-11-30;coca cola
+2026-12-04;ALDI SÜD;Original Taste;2;1.29;0.65;2026-12-12;2026-12-11;coca cola
+2026-12-04;PENNY;Cola;2;1.49;0.75;2026-12-05;2026-11-30;coca cola
+2026-12-04;Lidl;Limonade;2;1.49;0.75;2026-12-05;2026-12-03;coca cola
+2026-12-04;REWE (47053);Cola;2;1.49;0.75;2026-12-05;2026-11-30;coca cola
+2026-12-04;Netto Marken-Discount;Limonade;2;1.99;1;2026-12-05;2026-12-04;coca cola
+2026-12-04;REWE (47053);Cola;10;12.99;1.3;2026-12-05;2026-11-30;coca cola
+2026-12-04;ALDI SÜD;Original Taste;6;7.99;1.33;2026-12-05;2026-12-04;coca cola
+2026-12-04;REWE (47053);Cola;6;7.99;1.33;2026-12-05;2026-11-30;coca cola
+2026-12-04;Thomas Philipps;Erfrischungsgetränke;0.33;0.49;1.48;2026-12-05;2026-11-30;coca cola
+2026-12-04;ALDI SÜD;Cola;1.98;3.49;1.76;2026-12-12;2026-12-07;coca cola
+2026-12-04;REWE (47053);Cola;3.3;5.99;1.82;2026-12-05;2026-11-30;coca cola
+2026-12-04;ROSSMANN;Cola;0.5;0.99;1.98;2026-12-04;2026-11-30;coca cola
+2026-12-04;PENNY;Cola;1.98;3.99;2.02;2026-12-05;2026-12-03;coca cola
+2026-12-04;Netto Marken-Discount;Limonade;1.98;3.99;2.02;2026-12-05;2026-11-30;coca cola
+2026-12-04;Lidl;Cola;1.98;3.99;2.02;2026-12-12;2026-12-07;coca cola
+2026-12-04;REWE (47053);Cola;1.98;3.99;2.02;2026-12-05;2026-11-30;coca cola
+2026-12-04;trinkgut;Cola;0.33;0.79;2.39;2026-12-05;2026-11-30;coca cola
+2026-12-04;Netto Marken-Discount;Mischgetränk;1.98;9.99;5.05;2026-12-05;2026-11-30;coca cola
+2026-12-04;Kaufland;Nutella Nuss-Nugat Creme;1;5.99;5.99;2026-12-05;2026-11-30;Ferrero Nutella Brotaufstrich
+2026-12-04;PENNY;Nutella Nuss-Nugat Creme;0.825;4.99;6.05;2026-12-05;2026-11-30;Ferrero Nutella Brotaufstrich
+2026-12-04;REWE (47053);Nutella Plant-Based Vegan;0.35;2.49;7.11;2026-12-05;2026-11-30;Ferrero Nutella Brotaufstrich
+2026-12-04;Lidl;Nutella;1;7.49;7.49;2026-12-12;2026-12-07;Ferrero Nutella Brotaufstrich
+2026-12-04;Kaufland;Nutella Biscuits;0.304;2.99;9.84;2026-12-05;2026-11-30;Ferrero Nutella Brotaufstrich
+2026-12-04;Kaufland;Nutella B-ready;0.132;1.99;15.08;2026-12-05;2026-11-30;Ferrero Nutella Brotaufstrich
+2026-12-04;Lidl;Nutella 2 Deko-Gewürzstreuer;0.06;4.29;71.5;2026-12-05;2026-11-30;Ferrero Nutella Brotaufstrich
+2026-12-04;Lidl;Tomato-Ketchup;1.17;2.99;2.56;2026-12-12;2026-12-10;Heinz Ketchup
+2026-12-04;ALDI SÜD;Tomato-Ketchup;0.4;1.49;3.72;2026-12-05;2026-11-30;Heinz Ketchup
+2026-12-04;Kaufland;H-Milch;1;0.79;0.79;2026-12-05;2026-12-03;K-Classic H-Vollmilch
+2026-12-04;PENNY;Spaghetteria;0.178;1.49;8.37;2026-12-05;2026-12-03;Knorr Spaghetteria
+2026-12-04;Kaufland;Unstoppables Wäscheparfüm XL;0.495;7.99;16.14;2026-12-05;2026-12-03;Lenor Wäscheparfüm XL
+2026-12-04;Lidl;Energy Drink;0.5;0.75;1.5;2026-12-12;2026-12-10;Monster Energy
+2026-12-04;PENNY;Energy Drink;5;8.89;1.78;2026-12-05;2026-12-03;Monster Energy
+2026-12-04;Kaufland;Cremefine;0.25;0.79;3.16;2026-12-05;2026-12-04;Rama Cremefine
+2026-12-04;ALDI SÜD;Cremefine;0.25;0.79;3.16;2026-12-12;2026-12-11;Rama Cremefine
+2026-12-04;Lidl;Cremefine;0.25;0.99;3.96;2026-12-12;2026-12-10;Rama Cremefine
+2026-12-04;ALDI SÜD;Ramen Nudeln vegan;0.3;0.79;2.63;2026-12-12;2026-12-07;Ramen
+2026-12-04;ALDI SÜD;Ramen Premium;0.088;0.99;11.25;2026-12-12;2026-12-11;Ramen
+2026-12-04;REWE (47053);Chicken Ramen;0.115;1.49;12.96;2026-12-05;2026-11-30;Ramen
+2026-12-04;Lidl;Energy Drink;1.5;5.29;3.53;2026-12-05;2026-11-30;Red Bull
+2026-12-04;ROSSMANN;Energy Drink;0.25;0.99;3.96;2026-12-04;2026-11-30;Red Bull
+2026-12-04;trinkgut;Energy Drink;0.25;0.99;3.96;2026-12-05;2026-11-30;Red Bull
+2026-12-04;REWE (47053);Energy Drink;0.25;0.99;3.96;2026-12-05;2026-11-30;Red Bull
+2026-12-04;Netto Marken-Discount;Energy Drink;0.355;1.59;4.48;2026-12-05;2026-11-30;Red Bull
+2026-12-05;Kaufland;Cola;2;1.29;0.65;2026-12-05;2026-11-30;coca cola
+2026-12-05;ALDI SÜD;Original Taste;2;1.29;0.65;2026-12-12;2026-12-11;coca cola
+2026-12-05;PENNY;Cola;2;1.49;0.75;2026-12-05;2026-11-30;coca cola
+2026-12-05;Lidl;Limonade;2;1.49;0.75;2026-12-05;2026-12-03;coca cola
+2026-12-05;REWE (47053);Cola;2;1.49;0.75;2026-12-05;2026-11-30;coca cola
+2026-12-05;Netto Marken-Discount;Limonade;2;1.99;1;2026-12-05;2026-12-04;coca cola
+2026-12-05;REWE (47053);Cola;10;12.99;1.3;2026-12-05;2026-11-30;coca cola
+2026-12-05;ALDI SÜD;Original Taste;6;7.99;1.33;2026-12-05;2026-12-04;coca cola
+2026-12-05;REWE (47053);Cola;6;7.99;1.33;2026-12-05;2026-11-30;coca cola
+2026-12-05;Thomas Philipps;Erfrischungsgetränke;0.33;0.49;1.48;2026-12-05;2026-11-30;coca cola
+2026-12-05;ALDI SÜD;Cola;1.98;3.49;1.76;2026-12-12;2026-12-07;coca cola
+2026-12-05;REWE (47053);Cola;3.3;5.99;1.82;2026-12-05;2026-11-30;coca cola
+2026-12-05;PENNY;Cola;1.98;3.99;2.02;2026-12-05;2026-12-03;coca cola
+2026-12-05;Netto Marken-Discount;Limonade;1.98;3.99;2.02;2026-12-05;2026-11-30;coca cola
+2026-12-05;Lidl;Cola;1.98;3.99;2.02;2026-12-12;2026-12-07;coca cola
+2026-12-05;REWE (47053);Cola;1.98;3.99;2.02;2026-12-05;2026-11-30;coca cola
+2026-12-05;trinkgut;Cola;0.33;0.79;2.39;2026-12-05;2026-11-30;coca cola
+2026-12-05;Netto Marken-Discount;Mischgetränk;1.98;9.99;5.05;2026-12-05;2026-11-30;coca cola
+2026-12-05;Kaufland;Nutella Nuss-Nugat Creme;1;5.99;5.99;2026-12-05;2026-11-30;Ferrero Nutella Brotaufstrich
+2026-12-05;PENNY;Nutella Nuss-Nugat Creme;0.825;4.99;6.05;2026-12-05;2026-11-30;Ferrero Nutella Brotaufstrich
+2026-12-05;REWE (47053);Nutella Plant-Based Vegan;0.35;2.49;7.11;2026-12-05;2026-11-30;Ferrero Nutella Brotaufstrich
+2026-12-05;Lidl;Nutella;1;7.49;7.49;2026-12-12;2026-12-07;Ferrero Nutella Brotaufstrich
+2026-12-05;Kaufland;Nutella Biscuits;0.304;2.99;9.84;2026-12-05;2026-11-30;Ferrero Nutella Brotaufstrich
+2026-12-05;Kaufland;Nutella B-ready;0.132;1.99;15.08;2026-12-05;2026-11-30;Ferrero Nutella Brotaufstrich
+2026-12-05;Lidl;Nutella 2 Deko-Gewürzstreuer;0.06;4.29;71.5;2026-12-05;2026-11-30;Ferrero Nutella Brotaufstrich
+2026-12-05;Lidl;Tomato-Ketchup;1.17;2.99;2.56;2026-12-12;2026-12-10;Heinz Ketchup
+2026-12-05;ALDI SÜD;Tomato-Ketchup;0.4;1.49;3.72;2026-12-05;2026-11-30;Heinz Ketchup
+2026-12-05;Kaufland;H-Milch;1;0.79;0.79;2026-12-05;2026-12-03;K-Classic H-Vollmilch
+2026-12-05;PENNY;Spaghetteria;0.178;1.49;8.37;2026-12-05;2026-12-03;Knorr Spaghetteria
+2026-12-05;Kaufland;Unstoppables Wäscheparfüm XL;0.495;7.99;16.14;2026-12-05;2026-12-03;Lenor Wäscheparfüm XL
+2026-12-05;Lidl;Energy Drink;0.5;0.75;1.5;2026-12-12;2026-12-10;Monster Energy
+2026-12-05;PENNY;Energy Drink;5;8.89;1.78;2026-12-05;2026-12-03;Monster Energy
+2026-12-05;Kaufland;Cremefine;0.25;0.79;3.16;2026-12-05;2026-12-04;Rama Cremefine
+2026-12-05;ALDI SÜD;Cremefine;0.25;0.79;3.16;2026-12-12;2026-12-11;Rama Cremefine
+2026-12-05;Lidl;Cremefine;0.25;0.99;3.96;2026-12-12;2026-12-10;Rama Cremefine
+2026-12-05;ALDI SÜD;Ramen Nudeln vegan;0.3;0.79;2.63;2026-12-12;2026-12-07;Ramen
+2026-12-05;ALDI SÜD;Ramen Premium;0.088;0.99;11.25;2026-12-12;2026-12-11;Ramen
+2026-12-05;REWE (47053);Chicken Ramen;0.115;1.49;12.96;2026-12-05;2026-11-30;Ramen
+2026-12-05;Lidl;Energy Drink;1.5;5.29;3.53;2026-12-05;2026-11-30;Red Bull
+2026-12-05;trinkgut;Energy Drink;0.25;0.99;3.96;2026-12-05;2026-11-30;Red Bull
+2026-12-05;REWE (47053);Energy Drink;0.25;0.99;3.96;2026-12-05;2026-11-30;Red Bull
+2026-12-05;Netto Marken-Discount;Energy Drink;0.355;1.59;4.48;2026-12-05;2026-11-30;Red Bull
+2026-12-06;Lidl;Cola;1.25;0.79;0.63;2026-12-19;2026-12-14;coca cola
+2026-12-06;ALDI SÜD;Original Taste;2;1.29;0.65;2026-12-12;2026-12-11;coca cola
+2026-12-06;Netto Marken-Discount;Cola;1.25;0.99;0.79;2026-12-12;2026-12-10;coca cola
+2026-12-06;REWE (47053);Cola;12;11.99;1;2026-12-12;2026-12-07;coca cola
+2026-12-06;Netto Marken-Discount;Cola;10;13.99;1.4;2026-12-12;2026-12-07;coca cola
+2026-12-06;ALDI SÜD;Cola;1.98;3.49;1.76;2026-12-12;2026-12-07;coca cola
+2026-12-06;PENNY;Weihnachts-Cola;3.3;5.99;1.82;2026-12-12;2026-12-07;coca cola
+2026-12-06;Lidl;Cola;1.98;3.99;2.02;2026-12-12;2026-12-07;coca cola
+2026-12-06;Lidl;Nutella;1;7.49;7.49;2026-12-12;2026-12-07;Ferrero Nutella Brotaufstrich
+2026-12-06;Lidl;Nutella;0.5;3.99;7.98;2026-12-19;2026-12-14;Ferrero Nutella Brotaufstrich
+2026-12-06;Netto Marken-Discount;Gemischt-Hackfleisch;0.5;3.49;6.98;2026-12-12;2026-12-07;Gut Ponholz Gemischt-Hackfleisch
+2026-12-06;Lidl;Tomato-Ketchup;1.17;2.99;2.56;2026-12-12;2026-12-10;Heinz Ketchup
+2026-12-06;Netto Marken-Discount;Tomato-Ketchup;0.4;1.99;4.97;2026-12-12;2026-12-07;Heinz Ketchup
+2026-12-06;REWE (47053);Spaghetteria Pasta Spinaci Käse;0.178;1.49;8.37;2026-12-12;2026-12-07;Knorr Spaghetteria
+2026-12-06;Lidl;Energy Drink;0.5;0.75;1.5;2026-12-12;2026-12-10;Monster Energy
+2026-12-06;REWE (47053);Energy Drink;0.5;0.89;1.78;2026-12-12;2026-12-07;Monster Energy
+2026-12-06;Netto Marken-Discount;Energy Drink;0.5;0.99;1.98;2026-12-12;2026-12-07;Monster Energy
+2026-12-06;PENNY;Energy Drink;0.5;0.99;1.98;2026-12-12;2026-12-10;Monster Energy
+2026-12-06;ALDI SÜD;Cremefine;0.25;0.79;3.16;2026-12-12;2026-12-11;Rama Cremefine
+2026-12-06;Lidl;Cremefine;0.25;0.99;3.96;2026-12-12;2026-12-10;Rama Cremefine
+2026-12-06;PENNY;Cremefine;0.25;0.99;3.96;2026-12-12;2026-12-07;Rama Cremefine
+2026-12-06;ALDI SÜD;Ramen Nudeln vegan;0.3;0.79;2.63;2026-12-12;2026-12-07;Ramen
+2026-12-06;ALDI SÜD;Ramen Premium;0.088;0.99;11.25;2026-12-12;2026-12-11;Ramen
+2026-12-06;PENNY;Buldak Spicy Ramen;0.07;1.79;25.57;2026-12-12;2026-12-07;Ramen
+2026-12-06;Lidl;Energy Drink;0.25;0.99;3.96;2026-12-19;2026-12-14;Red Bull
+2026-12-06;Netto Marken-Discount;Energy Drink;0.25;0.99;3.96;2026-12-12;2026-12-10;Red Bull
+2026-12-06;PENNY;Toilettenpapier Ultra Soft;20;8.49;0.42;2026-12-12;2026-12-07;Zewa Toilettenpapier Ultra Soft
