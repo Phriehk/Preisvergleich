@@ -1697,3 +1697,240 @@ datum;markt;produkt;liter;preis;preis_pro_liter;gueltig_bis;gueltig_von;gruppe
 2026-12-06;Lidl;Energy Drink;0.25;0.99;3.96;2026-12-19;2026-12-14;Red Bull
 2026-12-06;Netto Marken-Discount;Energy Drink;0.25;0.99;3.96;2026-12-12;2026-12-10;Red Bull
 2026-12-06;PENNY;Toilettenpapier Ultra Soft;20;8.49;0.42;2026-12-12;2026-12-07;Zewa Toilettenpapier Ultra Soft
+2026-12-07;Lidl;Cola;1.25;0.79;0.63;2026-12-19;2026-12-14;coca cola
+2026-12-07;ALDI SÜD;Original Taste;2;1.29;0.65;2026-12-12;2026-12-11;coca cola
+2026-12-07;Netto Marken-Discount;Cola;1.25;0.99;0.79;2026-12-12;2026-12-10;coca cola
+2026-12-07;REWE (47053);Cola;12;11.99;1;2026-12-12;2026-12-07;coca cola
+2026-12-07;Netto Marken-Discount;Cola;10;13.99;1.4;2026-12-12;2026-12-07;coca cola
+2026-12-07;ALDI SÜD;Cola;1.98;3.49;1.76;2026-12-12;2026-12-07;coca cola
+2026-12-07;PENNY;Weihnachts-Cola;3.3;5.99;1.82;2026-12-12;2026-12-07;coca cola
+2026-12-07;Lidl;Cola;1.98;3.99;2.02;2026-12-12;2026-12-07;coca cola
+2026-12-07;Lidl;Nutella;1;7.49;7.49;2026-12-12;2026-12-07;Ferrero Nutella Brotaufstrich
+2026-12-07;Lidl;Nutella;0.5;3.99;7.98;2026-12-19;2026-12-14;Ferrero Nutella Brotaufstrich
+2026-12-07;Kaufland;Nutella-Eiscreme;0.47;3.99;8.49;2026-12-12;2026-12-07;Ferrero Nutella Brotaufstrich
+2026-12-07;Netto Marken-Discount;Gemischt-Hackfleisch;0.5;3.49;6.98;2026-12-12;2026-12-07;Gut Ponholz Gemischt-Hackfleisch
+2026-12-07;Lidl;Tomato-Ketchup;1.17;2.99;2.56;2026-12-12;2026-12-10;Heinz Ketchup
+2026-12-07;Kaufland;Tomaten Ketchup;0.5;1.69;3.38;2026-12-12;2026-12-07;Heinz Ketchup
+2026-12-07;Netto Marken-Discount;Tomato-Ketchup;0.4;1.99;4.97;2026-12-12;2026-12-07;Heinz Ketchup
+2026-12-07;REWE (47053);Spaghetteria Pasta Spinaci Käse;0.178;1.49;8.37;2026-12-12;2026-12-07;Knorr Spaghetteria
+2026-12-07;Kaufland;Wäscheparfüm;0.155;3.49;22.52;2026-12-12;2026-12-07;Lenor Wäscheparfüm
+2026-12-07;Kaufland;Wäscheparfüm;0.155;3.49;22.52;2026-12-12;2026-12-07;Lenor Wäscheparfüm XL
+2026-12-07;Lidl;Energy Drink;0.5;0.75;1.5;2026-12-12;2026-12-10;Monster Energy
+2026-12-07;Kaufland;Energy Drink;0.5;0.88;1.76;2026-12-12;2026-12-07;Monster Energy
+2026-12-07;REWE (47053);Energy Drink;0.5;0.89;1.78;2026-12-12;2026-12-07;Monster Energy
+2026-12-07;Netto Marken-Discount;Energy Drink;0.5;0.99;1.98;2026-12-12;2026-12-07;Monster Energy
+2026-12-07;PENNY;Energy Drink;0.5;0.99;1.98;2026-12-12;2026-12-10;Monster Energy
+2026-12-07;ALDI SÜD;Cremefine;0.25;0.79;3.16;2026-12-12;2026-12-11;Rama Cremefine
+2026-12-07;Lidl;Cremefine;0.25;0.99;3.96;2026-12-12;2026-12-10;Rama Cremefine
+2026-12-07;PENNY;Cremefine;0.25;0.99;3.96;2026-12-12;2026-12-07;Rama Cremefine
+2026-12-07;ALDI SÜD;Ramen Nudeln vegan;0.3;0.79;2.63;2026-12-12;2026-12-07;Ramen
+2026-12-07;ALDI SÜD;Ramen Premium;0.088;0.99;11.25;2026-12-12;2026-12-11;Ramen
+2026-12-07;PENNY;Buldak Spicy Ramen;0.07;1.79;25.57;2026-12-12;2026-12-07;Ramen
+2026-12-07;Lidl;Energy Drink;0.25;0.99;3.96;2026-12-19;2026-12-14;Red Bull
+2026-12-07;Netto Marken-Discount;Energy Drink;0.25;0.99;3.96;2026-12-12;2026-12-10;Red Bull
+2026-12-07;PENNY;Toilettenpapier Ultra Soft;20;8.49;0.42;2026-12-12;2026-12-07;Zewa Toilettenpapier Ultra Soft
+2026-12-07;ALDI SÜD;Toilettenpapier Ultra Soft XXL;16;6.99;0.44;2026-12-19;2026-12-14;Zewa Toilettenpapier Ultra Soft
+2026-12-08;Lidl;Cola;1.25;0.79;0.63;2026-12-19;2026-12-14;coca cola
+2026-12-08;ALDI SÜD;Original Taste;2;1.29;0.65;2026-12-12;2026-12-11;coca cola
+2026-12-08;Netto Marken-Discount;Cola;1.25;0.99;0.79;2026-12-12;2026-12-10;coca cola
+2026-12-08;REWE (47053);Cola;12;11.99;1;2026-12-12;2026-12-07;coca cola
+2026-12-08;Netto Marken-Discount;Cola;10;13.99;1.4;2026-12-12;2026-12-07;coca cola
+2026-12-08;trinkgut;Cola;10;13.99;1.4;2026-12-12;2026-12-07;coca cola
+2026-12-08;ALDI SÜD;Cola;1.98;3.49;1.76;2026-12-12;2026-12-07;coca cola
+2026-12-08;PENNY;Weihnachts-Cola;3.3;5.99;1.82;2026-12-12;2026-12-07;coca cola
+2026-12-08;Lidl;Cola;1.98;3.99;2.02;2026-12-12;2026-11-07;coca cola
+2026-12-08;trinkgut;Mischgetränk;0.33;1.99;6.03;2026-12-12;2026-12-07;coca cola
+2026-12-08;Lidl;Nutella;1;7.49;7.49;2026-12-12;2026-11-07;Ferrero Nutella Brotaufstrich
+2026-12-08;Lidl;Nutella;0.5;3.99;7.98;2026-12-19;2026-12-14;Ferrero Nutella Brotaufstrich
+2026-12-08;Kaufland;Nutella-Eiscreme;0.47;3.99;8.49;2026-12-12;2026-12-07;Ferrero Nutella Brotaufstrich
+2026-12-08;Netto Marken-Discount;Gemischt-Hackfleisch;0.5;3.49;6.98;2026-12-12;2026-12-07;Gut Ponholz Gemischt-Hackfleisch
+2026-12-08;Lidl;Tomato-Ketchup;1.17;2.99;2.56;2026-12-12;2026-12-10;Heinz Ketchup
+2026-12-08;Kaufland;Tomaten Ketchup;0.5;1.69;3.38;2026-12-12;2026-12-10;Heinz Ketchup
+2026-12-08;Netto Marken-Discount;Tomato-Ketchup;0.4;1.99;4.97;2026-12-12;2026-12-07;Heinz Ketchup
+2026-12-08;REWE (47053);Spaghetteria Pasta Spinaci Käse;0.178;1.49;8.37;2026-12-12;2026-12-07;Knorr Spaghetteria
+2026-12-08;Kaufland;Wäscheparfüm;0.155;3.49;22.52;2026-12-12;2026-12-07;Lenor Wäscheparfüm
+2026-12-08;Kaufland;Wäscheparfüm;0.155;3.49;22.52;2026-12-12;2026-12-07;Lenor Wäscheparfüm XL
+2026-12-08;Lidl;Energy Drink;0.5;0.75;1.5;2026-12-12;2026-12-10;Monster Energy
+2026-12-08;Kaufland;Energy Drink;0.5;0.88;1.76;2026-12-12;2026-12-07;Monster Energy
+2026-12-08;REWE (47053);Energy Drink;0.5;0.89;1.78;2026-12-12;2026-12-07;Monster Energy
+2026-12-08;trinkgut;Energy Drink;0.5;0.95;1.9;2026-12-12;2026-12-07;Monster Energy
+2026-12-08;Netto Marken-Discount;Energy Drink;0.5;0.99;1.98;2026-12-12;2026-12-07;Monster Energy
+2026-12-08;PENNY;Energy Drink;0.5;0.99;1.98;2026-12-12;2026-12-10;Monster Energy
+2026-12-08;ALDI SÜD;Cremefine;0.25;0.79;3.16;2026-12-12;2026-12-11;Rama Cremefine
+2026-12-08;Lidl;Cremefine;0.25;0.99;3.96;2026-12-12;2026-12-10;Rama Cremefine
+2026-12-08;PENNY;Cremefine;0.25;0.99;3.96;2026-12-12;2026-12-07;Rama Cremefine
+2026-12-08;ALDI SÜD;Ramen Nudeln vegan;0.3;0.79;2.63;2026-12-12;2026-12-07;Ramen
+2026-12-08;ALDI SÜD;Ramen Premium;0.088;0.99;11.25;2026-12-12;2026-12-11;Ramen
+2026-12-08;PENNY;Buldak Spicy Ramen;0.07;1.79;25.57;2026-12-12;2026-12-07;Ramen
+2026-12-08;Lidl;Energy Drink;0.25;0.99;3.96;2026-12-19;2026-12-14;Red Bull
+2026-12-08;Netto Marken-Discount;Energy Drink;0.25;0.99;3.96;2026-12-12;2026-12-10;Red Bull
+2026-12-08;PENNY;Toilettenpapier Ultra Soft;20;8.49;0.42;2026-12-12;2026-12-07;Zewa Toilettenpapier Ultra Soft
+2026-12-08;ALDI SÜD;Toilettenpapier Ultra Soft XXL;16;6.99;0.44;2026-12-19;2026-12-14;Zewa Toilettenpapier Ultra Soft
+2026-12-09;Lidl;Cola;1.25;0.79;0.63;2026-12-19;2026-12-14;coca cola
+2026-12-09;ALDI SÜD;Original Taste;2;1.29;0.65;2026-12-12;2026-12-11;coca cola
+2026-12-09;Netto Marken-Discount;Cola;1.25;0.99;0.79;2026-12-12;2026-12-10;coca cola
+2026-12-09;REWE (47053);Cola;12;11.99;1;2026-12-12;2026-12-07;coca cola
+2026-12-09;Netto Marken-Discount;Cola;10;13.99;1.4;2026-12-12;2026-12-07;coca cola
+2026-12-09;trinkgut;Cola;10;13.99;1.4;2026-12-12;2026-12-07;coca cola
+2026-12-09;ALDI SÜD;Cola;1.98;3.49;1.76;2026-12-12;2026-12-07;coca cola
+2026-12-09;PENNY;Weihnachts-Cola;3.3;5.99;1.82;2026-12-12;2026-12-07;coca cola
+2026-12-09;Lidl;Cola;1.98;3.99;2.02;2026-12-12;2026-12-07;coca cola
+2026-12-09;trinkgut;Mischgetränk;0.33;1.99;6.03;2026-12-12;2026-12-07;coca cola
+2026-12-09;Lidl;Nutella;1;7.49;7.49;2026-12-12;2026-12-07;Ferrero Nutella Brotaufstrich
+2026-12-09;Lidl;Nutella;0.5;3.99;7.98;2026-12-19;2026-12-14;Ferrero Nutella Brotaufstrich
+2026-12-09;Kaufland;Nutella-Eiscreme;0.47;3.99;8.49;2026-12-12;2026-12-07;Ferrero Nutella Brotaufstrich
+2026-12-09;Netto Marken-Discount;Gemischt-Hackfleisch;0.5;3.49;6.98;2026-12-12;2026-12-07;Gut Ponholz Gemischt-Hackfleisch
+2026-12-09;Lidl;Tomato-Ketchup;1.17;2.99;2.56;2026-12-12;2026-12-10;Heinz Ketchup
+2026-12-09;Kaufland;Tomaten Ketchup;0.5;1.69;3.38;2026-12-12;2026-12-10;Heinz Ketchup
+2026-12-09;Netto Marken-Discount;Tomato-Ketchup;0.4;1.99;4.97;2026-12-12;2026-12-07;Heinz Ketchup
+2026-12-09;REWE (47053);Spaghetteria Pasta Spinaci Käse;0.178;1.49;8.37;2026-12-12;2026-12-07;Knorr Spaghetteria
+2026-12-09;Kaufland;Wäscheparfüm;0.155;3.49;22.52;2026-12-12;2026-12-07;Lenor Wäscheparfüm
+2026-12-09;Kaufland;Wäscheparfüm;0.155;3.49;22.52;2026-12-12;2026-12-07;Lenor Wäscheparfüm XL
+2026-12-09;Lidl;Energy Drink;0.5;0.75;1.5;2026-12-12;2026-12-10;Monster Energy
+2026-12-09;Kaufland;Energy Drink;0.5;0.88;1.76;2026-12-12;2026-12-07;Monster Energy
+2026-12-09;REWE (47053);Energy Drink;0.5;0.89;1.78;2026-12-12;2026-12-07;Monster Energy
+2026-12-09;trinkgut;Energy Drink;0.5;0.95;1.9;2026-12-12;2026-12-07;Monster Energy
+2026-12-09;Netto Marken-Discount;Energy Drink;0.5;0.99;1.98;2026-12-12;2026-12-07;Monster Energy
+2026-12-09;PENNY;Energy Drink;0.5;0.99;1.98;2026-12-12;2026-12-10;Monster Energy
+2026-12-09;ALDI SÜD;Cremefine;0.25;0.79;3.16;2026-12-12;2026-12-11;Rama Cremefine
+2026-12-09;Lidl;Cremefine;0.25;0.99;3.96;2026-12-12;2026-12-10;Rama Cremefine
+2026-12-09;PENNY;Cremefine;0.25;0.99;3.96;2026-12-12;2026-12-07;Rama Cremefine
+2026-12-09;ALDI SÜD;Ramen Nudeln vegan;0.3;0.79;2.63;2026-12-12;2026-12-07;Ramen
+2026-12-09;ALDI SÜD;Ramen Premium;0.088;0.99;11.25;2026-12-12;2026-12-11;Ramen
+2026-12-09;PENNY;Buldak Spicy Ramen;0.07;1.79;25.57;2026-12-12;2026-12-07;Ramen
+2026-12-09;Lidl;Energy Drink;0.25;0.99;3.96;2026-12-19;2026-12-14;Red Bull
+2026-12-09;Netto Marken-Discount;Energy Drink;0.25;0.99;3.96;2026-12-12;2026-12-10;Red Bull
+2026-12-09;PENNY;Toilettenpapier Ultra Soft;20;8.49;0.42;2026-12-12;2026-12-07;Zewa Toilettenpapier Ultra Soft
+2026-12-09;ALDI SÜD;Toilettenpapier Ultra Soft XXL;16;6.99;0.44;2026-12-19;2026-12-14;Zewa Toilettenpapier Ultra Soft
+2026-12-10;Lidl;Cola;1.25;0.79;0.63;2026-12-19;2026-12-14;coca cola
+2026-12-10;ALDI SÜD;Original Taste;2;1.29;0.65;2026-12-12;2026-12-11;coca cola
+2026-12-10;Netto Marken-Discount;Cola;1.25;0.99;0.79;2026-12-12;2026-12-10;coca cola
+2026-12-10;REWE (47053);Cola;12;11.99;1;2026-12-12;2026-12-07;coca cola
+2026-12-10;Netto Marken-Discount;Cola;10;13.99;1.4;2026-12-12;2026-12-07;coca cola
+2026-12-10;trinkgut;Cola;10;13.99;1.4;2026-12-12;2026-12-07;coca cola
+2026-12-10;ALDI SÜD;Cola;1.98;3.49;1.76;2026-12-12;2026-12-07;coca cola
+2026-12-10;PENNY;Weihnachts-Cola;3.3;5.99;1.82;2026-12-12;2026-12-07;coca cola
+2026-12-10;Lidl;Cola;1.98;3.99;2.02;2026-12-12;2026-12-07;coca cola
+2026-12-10;trinkgut;Mischgetränk;0.33;1.99;6.03;2026-12-12;2026-12-07;coca cola
+2026-12-10;Lidl;Nutella;1;7.49;7.49;2026-12-12;2026-12-07;Ferrero Nutella Brotaufstrich
+2026-12-10;Lidl;Nutella;0.5;3.99;7.98;2026-12-19;2026-12-14;Ferrero Nutella Brotaufstrich
+2026-12-10;Kaufland;Nutella-Eiscreme;0.47;3.99;8.49;2026-12-12;2026-12-07;Ferrero Nutella Brotaufstrich
+2026-12-10;Netto Marken-Discount;Gemischt-Hackfleisch;0.5;3.49;6.98;2026-12-12;2026-12-07;Gut Ponholz Gemischt-Hackfleisch
+2026-12-10;Lidl;Tomato-Ketchup;1.17;2.99;2.56;2026-12-12;2026-12-10;Heinz Ketchup
+2026-12-10;Kaufland;Tomaten Ketchup;0.5;1.69;3.38;2026-12-12;2026-12-10;Heinz Ketchup
+2026-12-10;Netto Marken-Discount;Tomato-Ketchup;0.4;1.99;4.97;2026-12-12;2026-12-07;Heinz Ketchup
+2026-12-10;REWE (47053);Spaghetteria Pasta Spinaci Käse;0.178;1.49;8.37;2026-12-12;2026-12-07;Knorr Spaghetteria
+2026-12-10;Kaufland;Wäscheparfüm;0.155;3.49;22.52;2026-12-12;2026-12-07;Lenor Wäscheparfüm
+2026-12-10;Kaufland;Wäscheparfüm;0.155;3.49;22.52;2026-12-12;2026-12-07;Lenor Wäscheparfüm XL
+2026-12-10;Lidl;Energy Drink;0.5;0.75;1.5;2026-12-12;2026-12-10;Monster Energy
+2026-12-10;Kaufland;Energy Drink;0.5;0.88;1.76;2026-12-12;2026-12-07;Monster Energy
+2026-12-10;REWE (47053);Energy Drink;0.5;0.89;1.78;2026-12-12;2026-12-07;Monster Energy
+2026-12-10;trinkgut;Energy Drink;0.5;0.95;1.9;2026-12-12;2026-12-07;Monster Energy
+2026-12-10;Netto Marken-Discount;Energy Drink;0.5;0.99;1.98;2026-12-12;2026-12-07;Monster Energy
+2026-12-10;PENNY;Energy Drink;0.5;0.99;1.98;2026-12-12;2026-12-10;Monster Energy
+2026-12-10;ALDI SÜD;Cremefine;0.25;0.79;3.16;2026-12-12;2026-12-11;Rama Cremefine
+2026-12-10;Lidl;Cremefine;0.25;0.99;3.96;2026-12-12;2026-12-10;Rama Cremefine
+2026-12-10;PENNY;Cremefine;0.25;0.99;3.96;2026-12-12;2026-12-07;Rama Cremefine
+2026-12-10;ALDI SÜD;Ramen Nudeln vegan;0.3;0.79;2.63;2026-12-12;2026-12-07;Ramen
+2026-12-10;ALDI SÜD;Ramen Premium;0.088;0.99;11.25;2026-12-12;2026-12-11;Ramen
+2026-12-10;PENNY;Buldak Spicy Ramen;0.07;1.79;25.57;2026-12-12;2026-12-07;Ramen
+2026-12-10;Lidl;Energy Drink;0.25;0.99;3.96;2026-12-19;2026-12-14;Red Bull
+2026-12-10;Netto Marken-Discount;Energy Drink;0.25;0.99;3.96;2026-12-12;2026-12-10;Red Bull
+2026-12-10;PENNY;Toilettenpapier Ultra Soft;20;8.49;0.42;2026-12-12;2026-12-07;Zewa Toilettenpapier Ultra Soft
+2026-12-10;ALDI SÜD;Toilettenpapier Ultra Soft XXL;16;6.99;0.44;2026-12-19;2026-12-14;Zewa Toilettenpapier Ultra Soft
+2026-12-11;Lidl;Cola;1.25;0.79;0.63;2026-12-19;2026-12-14;coca cola
+2026-12-11;ALDI SÜD;Original Taste;2;1.29;0.65;2026-12-12;2026-12-11;coca cola
+2026-12-11;Netto Marken-Discount;Cola;1.25;0.99;0.79;2026-12-12;2026-12-10;coca cola
+2026-12-11;REWE (47053);Cola;12;11.99;1;2026-12-12;2026-12-07;coca cola
+2026-12-11;Netto Marken-Discount;Cola;10;13.99;1.4;2026-12-12;2026-12-07;coca cola
+2026-12-11;trinkgut;Cola;10;13.99;1.4;2026-12-12;2026-12-07;coca cola
+2026-12-11;ALDI SÜD;Cola;1.98;3.49;1.76;2026-12-12;2026-12-07;coca cola
+2026-12-11;PENNY;Weihnachts-Cola;3.3;5.99;1.82;2026-12-12;2026-12-07;coca cola
+2026-12-11;Lidl;Cola;1.98;3.99;2.02;2026-12-12;2026-12-07;coca cola
+2026-12-11;trinkgut;Mischgetränk;0.33;1.99;6.03;2026-12-12;2026-12-07;coca cola
+2026-12-11;Lidl;Nutella;1;7.49;7.49;2026-12-12;2026-12-07;Ferrero Nutella Brotaufstrich
+2026-12-11;Lidl;Nutella;0.5;3.99;7.98;2026-12-19;2026-12-14;Ferrero Nutella Brotaufstrich
+2026-12-11;Kaufland;Nutella-Eiscreme;0.47;3.99;8.49;2026-12-12;2026-12-07;Ferrero Nutella Brotaufstrich
+2026-12-11;Netto Marken-Discount;Gemischt-Hackfleisch;0.5;3.49;6.98;2026-12-12;2026-12-07;Gut Ponholz Gemischt-Hackfleisch
+2026-12-11;Lidl;Tomato-Ketchup;1.17;2.99;2.56;2026-12-12;2026-12-10;Heinz Ketchup
+2026-12-11;Kaufland;Tomaten Ketchup;0.5;1.69;3.38;2026-12-12;2026-12-10;Heinz Ketchup
+2026-12-11;Netto Marken-Discount;Tomato-Ketchup;0.4;1.99;4.97;2026-12-12;2026-12-07;Heinz Ketchup
+2026-12-11;REWE (47053);Spaghetteria Pasta Spinaci Käse;0.178;1.49;8.37;2026-12-12;2026-12-07;Knorr Spaghetteria
+2026-12-11;Kaufland;Wäscheparfüm;0.155;3.49;22.52;2026-12-12;2026-12-07;Lenor Wäscheparfüm
+2026-12-11;Kaufland;Wäscheparfüm;0.155;3.49;22.52;2026-12-12;2026-12-07;Lenor Wäscheparfüm XL
+2026-12-11;Lidl;Energy Drink;0.5;0.75;1.5;2026-12-12;2026-12-10;Monster Energy
+2026-12-11;Kaufland;Energy Drink;0.5;0.88;1.76;2026-12-12;2026-12-07;Monster Energy
+2026-12-11;REWE (47053);Energy Drink;0.5;0.89;1.78;2026-12-12;2026-12-07;Monster Energy
+2026-12-11;trinkgut;Energy Drink;0.5;0.95;1.9;2026-12-12;2026-12-07;Monster Energy
+2026-12-11;Netto Marken-Discount;Energy Drink;0.5;0.99;1.98;2026-12-12;2026-12-07;Monster Energy
+2026-12-11;PENNY;Energy Drink;0.5;0.99;1.98;2026-12-12;2026-12-10;Monster Energy
+2026-12-11;ALDI SÜD;Cremefine;0.25;0.79;3.16;2026-12-12;2026-12-11;Rama Cremefine
+2026-12-11;Lidl;Cremefine;0.25;0.99;3.96;2026-12-12;2026-12-10;Rama Cremefine
+2026-12-11;PENNY;Cremefine;0.25;0.99;3.96;2026-12-12;2026-12-07;Rama Cremefine
+2026-12-11;ALDI SÜD;Ramen Nudeln vegan;0.3;0.79;2.63;2026-12-12;2026-12-07;Ramen
+2026-12-11;ALDI SÜD;Ramen Premium;0.088;0.99;11.25;2026-12-12;2026-12-11;Ramen
+2026-12-11;PENNY;Buldak Spicy Ramen;0.07;1.79;25.57;2026-12-12;2026-12-07;Ramen
+2026-12-11;Lidl;Energy Drink;0.25;0.99;3.96;2026-12-19;2026-12-14;Red Bull
+2026-12-11;Netto Marken-Discount;Energy Drink;0.25;0.99;3.96;2026-12-12;2026-12-10;Red Bull
+2026-12-11;PENNY;Toilettenpapier Ultra Soft;20;8.49;0.42;2026-12-12;2026-12-07;Zewa Toilettenpapier Ultra Soft
+2026-12-11;ALDI SÜD;Toilettenpapier Ultra Soft XXL;16;6.99;0.44;2026-12-19;2026-12-14;Zewa Toilettenpapier Ultra Soft
+2026-12-12;Lidl;Cola;1.25;0.79;0.63;2026-12-19;2026-12-14;coca cola
+2026-12-12;ALDI SÜD;Original Taste;2;1.29;0.65;2026-12-12;2026-12-11;coca cola
+2026-12-12;Netto Marken-Discount;Cola;1.25;0.99;0.79;2026-12-12;2026-12-10;coca cola
+2026-12-12;REWE (47053);Cola;12;11.99;1;2026-12-12;2026-12-07;coca cola
+2026-12-12;Netto Marken-Discount;Cola;10;13.99;1.4;2026-12-12;2026-12-07;coca cola
+2026-12-12;trinkgut;Cola;10;13.99;1.4;2026-12-12;2026-12-07;coca cola
+2026-12-12;ALDI SÜD;Cola;1.98;3.49;1.76;2026-12-12;2026-12-07;coca cola
+2026-12-12;PENNY;Weihnachts-Cola;3.3;5.99;1.82;2026-12-12;2026-12-07;coca cola
+2026-12-12;Lidl;Cola;1.98;3.99;2.02;2026-12-12;2026-12-07;coca cola
+2026-12-12;trinkgut;Mischgetränk;0.33;1.99;6.03;2026-12-12;2026-12-07;coca cola
+2026-12-12;Lidl;Nutella;1;7.49;7.49;2026-12-12;2026-12-07;Ferrero Nutella Brotaufstrich
+2026-12-12;Lidl;Nutella;0.5;3.99;7.98;2026-12-19;2026-12-14;Ferrero Nutella Brotaufstrich
+2026-12-12;Kaufland;Nutella-Eiscreme;0.47;3.99;8.49;2026-12-12;2026-12-07;Ferrero Nutella Brotaufstrich
+2026-12-12;Netto Marken-Discount;Gemischt-Hackfleisch;0.5;3.49;6.98;2026-12-12;2026-12-07;Gut Ponholz Gemischt-Hackfleisch
+2026-12-12;Lidl;Tomato-Ketchup;1.17;2.99;2.56;2026-12-12;2026-12-10;Heinz Ketchup
+2026-12-12;Kaufland;Tomaten Ketchup;0.5;1.69;3.38;2026-12-12;2026-12-10;Heinz Ketchup
+2026-12-12;Netto Marken-Discount;Tomato-Ketchup;0.4;1.99;4.97;2026-12-12;2026-12-07;Heinz Ketchup
+2026-12-12;REWE (47053);Spaghetteria Pasta Spinaci Käse;0.178;1.49;8.37;2026-12-12;2026-12-07;Knorr Spaghetteria
+2026-12-12;Kaufland;Wäscheparfüm;0.155;3.49;22.52;2026-12-12;2026-12-07;Lenor Wäscheparfüm
+2026-12-12;Kaufland;Wäscheparfüm;0.155;3.49;22.52;2026-12-12;2026-12-07;Lenor Wäscheparfüm XL
+2026-12-12;Lidl;Energy Drink;0.5;0.75;1.5;2026-12-12;2026-12-10;Monster Energy
+2026-12-12;Kaufland;Energy Drink;0.5;0.88;1.76;2026-12-12;2026-12-07;Monster Energy
+2026-12-12;REWE (47053);Energy Drink;0.5;0.89;1.78;2026-12-12;2026-12-07;Monster Energy
+2026-12-12;trinkgut;Energy Drink;0.5;0.95;1.9;2026-12-12;2026-12-07;Monster Energy
+2026-12-12;Netto Marken-Discount;Energy Drink;0.5;0.99;1.98;2026-12-12;2026-12-07;Monster Energy
+2026-12-12;PENNY;Energy Drink;0.5;0.99;1.98;2026-12-12;2026-12-10;Monster Energy
+2026-12-12;ALDI SÜD;Cremefine;0.25;0.79;3.16;2026-12-12;2026-12-11;Rama Cremefine
+2026-12-12;Lidl;Cremefine;0.25;0.99;3.96;2026-12-12;2026-12-10;Rama Cremefine
+2026-12-12;PENNY;Cremefine;0.25;0.99;3.96;2026-12-12;2026-12-07;Rama Cremefine
+2026-12-12;ALDI SÜD;Ramen Nudeln vegan;0.3;0.79;2.63;2026-12-12;2026-12-07;Ramen
+2026-12-12;ALDI SÜD;Ramen Premium;0.088;0.99;11.25;2026-12-12;2026-12-11;Ramen
+2026-12-12;PENNY;Buldak Spicy Ramen;0.07;1.79;25.57;2026-12-12;2026-12-07;Ramen
+2026-12-12;Lidl;Energy Drink;0.25;0.99;3.96;2026-12-19;2026-12-14;Red Bull
+2026-12-12;Netto Marken-Discount;Energy Drink;0.25;0.99;3.96;2026-12-12;2026-12-10;Red Bull
+2026-12-12;PENNY;Toilettenpapier Ultra Soft;20;8.49;0.42;2026-12-12;2026-12-07;Zewa Toilettenpapier Ultra Soft
+2026-12-12;ALDI SÜD;Toilettenpapier Ultra Soft XXL;16;6.99;0.44;2026-12-19;2026-12-14;Zewa Toilettenpapier Ultra Soft
+2026-12-12;ROSSMANN;Toilettenpapier Smart;4;3.49;0.87;2026-12-18;2026-12-14;Zewa Toilettenpapier Ultra Soft
+2026-12-13;Lidl;Cola;1.25;0.79;0.63;2026-12-24;2026-12-23;coca cola
+2026-12-13;Lidl;Cola;1.25;0.79;0.63;2026-12-19;2026-12-14;coca cola
+2026-12-13;ALDI SÜD;Cola;1.25;0.79;0.63;2026-12-24;2026-12-21;coca cola
+2026-12-13;ALDI SÜD;Original Taste;1.25;0.79;0.63;2026-12-19;2026-12-14;coca cola
+2026-12-13;REWE (47053);Cola;1.25;0.88;0.7;2026-12-19;2026-12-14;coca cola
+2026-12-13;PENNY;Cola;1.25;0.99;0.79;2026-12-19;2026-12-14;coca cola
+2026-12-13;Netto Marken-Discount;Kombikiste;12;9.99;0.83;2026-12-19;2026-12-14;coca cola
+2026-12-13;Thomas Philipps;Erfrischungsgetränke;0.33;0.49;1.48;2026-12-19;2026-12-14;coca cola
+2026-12-13;Lidl;Cola;6;9.99;1.67;2026-12-24;2026-12-21;coca cola
+2026-12-13;Netto Marken-Discount;Cola;1.98;3.99;2.02;2026-12-19;2026-12-14;coca cola
+2026-12-13;PENNY;Nutella Nuss-Nugat Creme;1;5.99;5.99;2026-12-19;2026-12-14;Ferrero Nutella Brotaufstrich
+2026-12-13;Lidl;Nutella;0.5;3.99;7.98;2026-12-19;2026-12-14;Ferrero Nutella Brotaufstrich
+2026-12-13;Thomas Philipps;Nutella Nuss-Nougat-Creme;0.025;0.74;29.6;2026-12-19;2026-12-14;Ferrero Nutella Brotaufstrich
+2026-12-13;Lidl;Wäscheparfüm XXL;0.735;11.99;16.31;2026-12-24;2026-12-23;Lenor Wäscheparfüm
+2026-12-13;Lidl;Wäscheparfüm XXL;0.735;11.99;16.31;2026-12-24;2026-12-23;Lenor Wäscheparfüm XL
+2026-12-13;Netto Marken-Discount;Baguette;0.16;1.11;6.94;2026-12-19;2026-12-17;Meggle Baguette
+2026-12-13;REWE (47053);Cremefine 100% Pflanzlich Vegan;0.2;0.99;4.95;2026-12-19;2026-12-14;Rama Cremefine
+2026-12-13;Netto Marken-Discount;Cremefine;0.2;1;5;2026-12-19;2026-12-18;Rama Cremefine
+2026-12-13;REWE (47053);Energy Drink;0.25;0.85;3.4;2026-12-19;2026-12-14;Red Bull
+2026-12-13;Lidl;Energy Drink;0.25;0.99;3.96;2026-12-19;2026-12-14;Red Bull
+2026-12-13;PENNY;Energy Drink;0.25;0.99;3.96;2026-12-19;2026-12-14;Red Bull
+2026-12-13;ALDI SÜD;Toilettenpapier Ultra Soft XXL;16;6.99;0.44;2026-12-19;2026-12-14;Zewa Toilettenpapier Ultra Soft
+2026-12-13;ROSSMANN;Toilettenpapier Smart;4;3.49;0.87;2026-12-18;2026-12-14;Zewa Toilettenpapier Ultra Soft
